@@ -1,0 +1,5 @@
+# Security: Ignore environment files containing live secrets
+.env
+
+# Modules
+node_modules
